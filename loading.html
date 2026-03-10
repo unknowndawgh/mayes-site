@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Loading...</title>
+
+    <style>
+      body {
+        background: #0b0f1a;
+        color: white;
+        font-family: "Courier New", monospace;
+        text-align: center;
+        padding-top: 200px;
+      }
+
+      .loader {
+        font-size: 22px;
+        margin-bottom: 30px;
+      }
+
+      .bar {
+        width: 300px;
+        height: 20px;
+        border: 2px solid white;
+        margin: auto;
+      }
+
+      .progress {
+        height: 100%;
+        width: 0%;
+        background: white;
+        animation: load 4s linear forwards;
+      }
+
+      @keyframes load {
+        0% {
+          width: 0%;
+        }
+        100% {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="loader">
+      <p>Saving memories with Mayes ♡</p>
+
+      <div class="bar">
+        <div class="progress"></div>
+      </div>
+
+      <p id="text">Initializing love.exe...</p>
+    </div>
+
+    <script>
+      setTimeout(() => {
+        document.getElementById("text").innerHTML = "Loading cute moments...";
+      }, 1500);
+
+      setTimeout(() => {
+        document.getElementById("text").innerHTML =
+          "Preparing next adventure...";
+      }, 3000);
+
+      setTimeout(() => {
+        window.location.href = "lock.html";
+      }, 4500);
+    </script>
+  </body>
+</html>

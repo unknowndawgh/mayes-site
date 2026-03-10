@@ -1,0 +1,84 @@
+<!doctype html>
+<html>
+  <head>
+    <title>For Mayes</title>
+
+    <style>
+      body {
+        background: #0b0f1a;
+        color: white;
+        font-family: "Courier New", monospace;
+        text-align: center;
+        padding-top: 120px;
+      }
+
+      h1 {
+        font-size: 40px;
+      }
+
+      button {
+        background: white;
+        color: black;
+        border: none;
+        padding: 12px 25px;
+        font-size: 18px;
+        cursor: pointer;
+        border-radius: 6px;
+        box-shadow: 4px 4px 0px #ccc;
+      }
+
+      button:active {
+        transform: translate(2px, 2px);
+        box-shadow: 2px 2px 0px #ccc;
+      }
+
+      .pixel-box {
+        border: 3px solid white;
+        display: inline-block;
+        padding: 20px;
+        margin-top: 30px;
+        background: #11172a;
+      }
+
+      #msg {
+        margin-top: 25px;
+        font-size: 18px;
+      }
+
+      .footer {
+        margin-top: 80px;
+        font-size: 14px;
+        color: #aaa;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <body>
+
+<audio autoplay loop>
+  <source src="glue.mp3" type="audio/mpeg">
+</audio>
+    <div class="pixel-box">
+      <h1>Hi Mayes ♡</h1>
+
+      <p>I made this tiny page for you.</p>
+
+      <button onclick="window.location.href = 'loading.html'">
+        Open message
+      </button>
+
+      <p id="msg"></p>
+    </div>
+
+    <div class="footer">Created by BNoah 🎮 somewhere under the same sky</div>
+
+    <script>
+      function showMessage() {
+        document.getElementById("msg").innerHTML =
+          "Even if we met in a game, I'm really glad it was you.";
+      }
+    </script>
+  </body>
+</html>
